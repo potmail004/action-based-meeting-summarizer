@@ -13,7 +13,6 @@ Hugging Face API Token (for Llama-3 summarization)
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![Deepgram](https://img.shields.io/badge/Deepgram-Nova--3-purple)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-Llama--3--8B-orange)
-![License](https://img.shields.io/badge/license-MIT-green)
 
 ---
 
